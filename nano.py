@@ -1,8 +1,10 @@
 name = "Neo"
-age = 20
+age = 19
 language = "python"
+city = "pune"
 
-print("My age is  ", age)
+print("MY city is" , city)
+print("My age is", age)
 print("I am learning ",language)
 print("HELLO",name)
 print("Welcome to git !")
